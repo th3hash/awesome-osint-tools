@@ -94,6 +94,9 @@ Tools for investigating identities, emails, and online aliases.
 - **GHunt** – Investigate Google accounts (Gmail, Photos, Maps, etc.) using public information.  
   - Repo: https://github.com/mxrch/ghunt [web:8]
 
+- **UserSearch** – Username, email and phone research with integrated premium OSINT data; limited free username checks, with an account required for full access and payment for premium data.
+  - Website: https://usersearch.com/
+
 ---
 
 ## Domain, Subdomain & Infrastructure
